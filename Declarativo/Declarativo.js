@@ -85,7 +85,7 @@ console.log(" Listar tareas iniciales:");
 console.log(ejecutarComando('listar'));
 console.log("\n" + "=".repeat(50) + "\n");
 
-console.log("➕ Agregar nueva tarea:");
+console.log(" Agregar nueva tarea:");
 console.log(ejecutarComando('agregar', 'Preparar presentación de paradigmas'));
 console.log("\n" + "=".repeat(50) + "\n");
 
